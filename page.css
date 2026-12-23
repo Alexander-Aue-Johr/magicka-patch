@@ -165,7 +165,13 @@ dialog.about{width:min(46rem,94vw);background:radial-gradient(ellipse at top lef
 #toolbar #github img{opacity:.82}
 #toolbar #github:hover img{opacity:1}
 .about .feature-list{color:#f7ce8f;font-size:.95em;line-height:1.55}
-.about h2{color:#ffdfa3;font:22px Georgia,serif;margin:1em 0 .45em}
+.about .video-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.35rem;margin:1em 0 .55em}
+.about .video-tabs button{font:1rem/1.3 Georgia,serif;min-height:44px;padding:.5em .35em;overflow-wrap:anywhere;white-space:normal;color:#e3c9ac;background:#281c17;border:1px solid #855b38}
+.about .video-tabs button:hover,.about .video-tabs button[aria-pressed=true]{color:#ffeac0;border-color:#edc77d;background:#53351e}
+.about .video-tabs button[aria-pressed=true]{box-shadow:inset 0 -3px #efbf70}
+.about .note.flash-warning{color:#ffd995;font-weight:600}
+.about .comparison-player{margin-bottom:1em}
+@media(max-width:520px){.about .video-tabs{grid-template-columns:1fr}.about .video-tabs button{min-height:36px}}
 .about video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#17121a;border:1px solid #977446}
 /* Keep the browser's playback controls below the comparison caption. */
 @supports (height:1cqi){
