@@ -4,26 +4,48 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="robots" content="index,follow"><meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data:; script-src 'self'; style-src 'self' 'unsafe-inline'; frame-src 'self'; connect-src 'self' https://eu.i.posthog.com; object-src 'none'; base-uri 'none'; form-action 'none'">
-  <title>Magicka Community Patch · Preview</title>
-  <link rel="stylesheet" href="./setup.css"><link rel="stylesheet" href="./buttons.css"><link rel="stylesheet" href="./page.css">
+  <title>Magicka Community Patch — Windows, Linux &amp; SteamOS</title>
+<meta name="description" content="An unofficial patch for the original Magicka on Steam. It improves stability, scene loading and multiplayer, and adds display options for Windows and Linux with Proton.">
+<link rel="canonical" href="https://alexander-aue-johr.github.io/magicka-patch/">
+
+<meta property="og:url" content="https://alexander-aue-johr.github.io/magicka-patch/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Magicka Community Patch — Windows, Linux &amp; SteamOS">
+<meta property="og:description" content="An unofficial patch for the original Magicka on Steam. It improves stability, scene loading and multiplayer, and adds display options for Windows and Linux with Proton.">
+<meta property="og:image" content="https://alexander-aue-johr.github.io/magicka-patch/classroom.jpg">
+<meta property="og:image:alt" content="Magicka Community Patch">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Magicka Community Patch","url":"https://alexander-aue-johr.github.io/magicka-patch/","description":"An unofficial patch for the original Magicka on Steam. It improves stability, scene loading and multiplayer, and adds display options for Windows and Linux with Proton.","softwareVersion":"0.1.0-preview.6","operatingSystem":["Windows","Linux (Proton)","SteamOS"],"applicationCategory":"GameApplication","inLanguage":["es-AR","ru-RU","uk-UA","de-DE","ja-JP","en-US","fr-FR","pt-BR","ko-KR","zh-CN","cs-CZ"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"downloadUrl":["https://github.com/Alexander-Aue-Johr/magicka-patch/releases/download/0.1.0-preview.6/MagickaCommunityPatchSetup.exe","https://github.com/Alexander-Aue-Johr/magicka-patch/releases/download/0.1.0-preview.6/MagickaPatchInstaller"]}</script>
+  <link rel="stylesheet" href="./setup.css"><link rel="stylesheet" href="./buttons.css?v=0.1.0-preview.6"><link rel="stylesheet" href="./page.css?v=0.1.0-preview.6">
 </head>
 <body>
-  <main id="stage"></main>
+  <main id="stage">
+    <article id="overview"><h1>Magicka Community Patch</h1><p>An unofficial patch for the original Magicka on Steam. It improves stability, scene loading and multiplayer, and adds display options for Windows and Linux with Proton.</p><p>Reduce screen flashes, scale the interface or play in borderless fullscreen. The code comparison shows how each change works.</p><p>Start Magicka once through Steam, close the game and run the installer. Check the game folder before confirming.</p><p>On Linux or SteamOS, open MagickaPatchInstaller. If needed, allow execution in the file’s properties first.</p><p>Back up your saves. For multiplayer, use the same preview on every computer.</p><h2>Installation and features</h2><nav><a lang="es-AR" hreflang="es-AR" href="./guide/es.html">Español</a> <a lang="ru-RU" hreflang="ru-RU" href="./guide/ru.html">Русский</a> <a lang="uk-UA" hreflang="uk-UA" href="./guide/uk.html">Українська</a> <a lang="de-DE" hreflang="de-DE" href="./guide/de.html">Deutsch</a> <a lang="ja-JP" hreflang="ja-JP" href="./guide/ja.html">日本語</a> <a lang="en-US" hreflang="en-US" href="./guide/en.html">English</a> <a lang="fr-FR" hreflang="fr-FR" href="./guide/fr.html">Français</a> <a lang="pt-BR" hreflang="pt-BR" href="./guide/pt.html">Português</a> <a lang="ko-KR" hreflang="ko-KR" href="./guide/ko.html">한국어</a> <a lang="zh-CN" hreflang="zh-CN" href="./guide/zh.html">简体中文</a> <a lang="cs-CZ" hreflang="cs-CZ" href="./guide/cs.html">Čeština</a></nav></article>
+  </main>
   <span id="preview"></span>
   <div id="effects" aria-hidden="true"></div>
-  <section id="progress" role="status"><h1>Magicka Community Patch</h1><p id="status"></p><progress></progress></section>
+  <section id="progress" role="status" hidden><h1>Magicka Community Patch</h1><p id="status"></p><progress></progress></section>
   <div id="toolbar" hidden>
-    <button id="info" type="button">ⓘ</button><button id="fullscreen" type="button"></button>
+    <a id="info" href="./guide/en.html" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="7.5" r="1.2"/><path d="M10 11h2.3v6M10 17h4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </a>
+    <button id="compare" type="button" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.7">
+        <rect x="2" y="4" width="20" height="16" rx="2"/><path d="M12 5v14"/><path stroke="#f49782" d="M5 12h4"/><path stroke="#aada93" d="M15 12h4m-2-2v4"/>
+      </g></svg>
+    </button>
+    <button id="fullscreen" type="button"></button>
     <button id="audio" type="button"></button><button id="options" type="button"></button>
   </div>
   <nav id="menu" hidden></nav>
   <div id="fallback">
-    <a id="windows" download href="https://github.com/Alexander-Aue-Johr/magicka-patch/releases/download/0.1.0-preview.5/MagickaCommunityPatchSetup.exe">Windows</a>
-    <a id="linux" download href="https://github.com/Alexander-Aue-Johr/magicka-patch/releases/download/0.1.0-preview.5/Magicka-Community-Patch-linux-x86_64.tar.gz">Linux</a>
+    <a id="windows" download href="https://github.com/Alexander-Aue-Johr/magicka-patch/releases/download/0.1.0-preview.6/MagickaCommunityPatchSetup.exe">Windows</a>
+    <a id="linux" download href="https://github.com/Alexander-Aue-Johr/magicka-patch/releases/download/0.1.0-preview.6/MagickaPatchInstaller">Linux / SteamOS</a>
     <a id="updater" href="magicka-patch://update/">Open updater</a>
   </div>
   <dialog aria-labelledby="dialog-title">
     <form method="dialog"><h1 id="dialog-title"></h1><div id="content"></div><footer></footer></form>
   </dialog>
-  <script type="module" src="./menu.js"></script>
+  <script type="module" src="./menu.js?v=0.1.0-preview.6"></script>
 </body></html>

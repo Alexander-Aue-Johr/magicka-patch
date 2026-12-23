@@ -1,0 +1,47 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'">
+<meta name="robots" content="index,follow">
+<title>Magicka Community Patch — 安装和功能</title>
+<meta name="description" content="适用于 Steam 版初代《Magicka》的非官方补丁。改善游戏稳定性、场景加载和多人联机体验，并为 Windows 和使用 Proton 的 Linux 系统提供更多显示选项。">
+<link rel="canonical" href="https://alexander-aue-johr.github.io/magicka-patch/guide/zh.html">
+<link rel="alternate" hreflang="es-AR" href="https://alexander-aue-johr.github.io/magicka-patch/guide/es.html">
+<link rel="alternate" hreflang="ru-RU" href="https://alexander-aue-johr.github.io/magicka-patch/guide/ru.html">
+<link rel="alternate" hreflang="uk-UA" href="https://alexander-aue-johr.github.io/magicka-patch/guide/uk.html">
+<link rel="alternate" hreflang="de-DE" href="https://alexander-aue-johr.github.io/magicka-patch/guide/de.html">
+<link rel="alternate" hreflang="ja-JP" href="https://alexander-aue-johr.github.io/magicka-patch/guide/ja.html">
+<link rel="alternate" hreflang="en-US" href="https://alexander-aue-johr.github.io/magicka-patch/guide/en.html">
+<link rel="alternate" hreflang="fr-FR" href="https://alexander-aue-johr.github.io/magicka-patch/guide/fr.html">
+<link rel="alternate" hreflang="pt-BR" href="https://alexander-aue-johr.github.io/magicka-patch/guide/pt.html">
+<link rel="alternate" hreflang="ko-KR" href="https://alexander-aue-johr.github.io/magicka-patch/guide/ko.html">
+<link rel="alternate" hreflang="zh-CN" href="https://alexander-aue-johr.github.io/magicka-patch/guide/zh.html">
+<link rel="alternate" hreflang="cs-CZ" href="https://alexander-aue-johr.github.io/magicka-patch/guide/cs.html">
+<link rel="alternate" hreflang="x-default" href="https://alexander-aue-johr.github.io/magicka-patch/guide/en.html">
+<meta property="og:url" content="https://alexander-aue-johr.github.io/magicka-patch/guide/zh.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="Magicka Community Patch — 安装和功能">
+<meta property="og:description" content="适用于 Steam 版初代《Magicka》的非官方补丁。改善游戏稳定性、场景加载和多人联机体验，并为 Windows 和使用 Proton 的 Linux 系统提供更多显示选项。">
+<meta property="og:image" content="https://alexander-aue-johr.github.io/magicka-patch/classroom.jpg">
+<meta property="og:image:alt" content="Magicka Community Patch">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Magicka Community Patch","url":"https://alexander-aue-johr.github.io/magicka-patch/","description":"适用于 Steam 版初代《Magicka》的非官方补丁。改善游戏稳定性、场景加载和多人联机体验，并为 Windows 和使用 Proton 的 Linux 系统提供更多显示选项。","softwareVersion":"0.1.0-preview.6","operatingSystem":["Windows","Linux (Proton)","SteamOS"],"applicationCategory":"GameApplication","inLanguage":["es-AR","ru-RU","uk-UA","de-DE","ja-JP","en-US","fr-FR","pt-BR","ko-KR","zh-CN","cs-CZ"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"downloadUrl":["https://github.com/Alexander-Aue-Johr/magicka-patch/releases/download/0.1.0-preview.6/MagickaCommunityPatchSetup.exe","https://github.com/Alexander-Aue-Johr/magicka-patch/releases/download/0.1.0-preview.6/MagickaPatchInstaller"]}</script>
+<link rel="stylesheet" href="../guide.css"></head><body><main>
+<header><a href="../?lang=zh-CN">‹ 进入教室</a><a href="https://github.com/Alexander-Aue-Johr/magicka-patch/releases/tag/0.1.0-preview.6">0.1.0-preview.6</a></header>
+<h1>Magicka Community Patch</h1><p class="lead">适用于 Steam 版初代《Magicka》的非官方补丁。改善游戏稳定性、场景加载和多人联机体验，并为 Windows 和使用 Proton 的 Linux 系统提供更多显示选项。</p>
+<img src="../classroom.jpg" width="1280" height="720" alt="Magicka Community Patch">
+<h2>安装或更新</h2><p>先从 Steam 启动一次 Magicka，退出游戏后打开安装程序。确认前请检查游戏目录。</p><p>在 Linux 或 SteamOS 上打开 MagickaPatchInstaller。如果无法运行，请先在文件属性中允许执行。</p>
+<aside>请先备份存档。多人联机时，所有电脑都应使用相同的预览版本。</aside>
+<div class="downloads"><a download href="https://github.com/Alexander-Aue-Johr/magicka-patch/releases/download/0.1.0-preview.6/MagickaCommunityPatchSetup.exe">Windows · 预览版</a><a download href="https://github.com/Alexander-Aue-Johr/magicka-patch/releases/download/0.1.0-preview.6/MagickaPatchInstaller">Linux / SteamOS · x86-64</a></div>
+<p>请在本地安装程序中管理游戏目录、遥测和自动更新，或卸载补丁。</p>
+<h2>补丁是如何工作的？</h2>
+<section><h3>加载与卸载顺序</h3><p>先加载下一场景，再卸载原场景，让共享的纹理和模型在过渡期间保持可用。</p></section>
+<section><h3>Steam 邀请</h3><p>游戏将 Steam 回复与当前邀请匹配，并等待大厅提供服务器信息。</p></section>
+<section><h3>Steam 消息发送</h3><p>Steam 可能将消息合并发送，等待约 200 毫秒。补丁请求立即发送可靠消息，有助于改善施法响应。</p></section>
+<section><h3>显示模式</h3><p>在主菜单或暂停菜单中选择窗口、无边框全屏或独占全屏。15 秒内未确认会恢复原模式。菜单书继续使用同一图形设备。游戏按保存的模式启动。窗口获得焦点时启用独占全屏，加载关卡时保持不变。切换时会防止深度缓冲区被过早释放。</p></section>
+<section><h3>界面缩放</h3><p>低于 2560 × 1440 也能放大界面。自动模式按高度选择比例，1080 像素及以下为 100%，更高为 125%，从 2160 起为 200%。小屏幕限制缩放时仍会为高分辨率保存偏好。</p></section>
+<section><h3>闪光强度</h3><p>在主菜单或暂停菜单中可从 100% 到 10% 每次调整十个百分点，也可关闭闪光。</p></section>
+<section><h3>自动更新</h3><p>预览版沿同一系列更新至稳定版。更新包含完整安装程序、游戏和代码对比。安装时间由你决定。</p></section>
+<p><a href="../?lang=zh-CN#changes">补丁是如何工作的？ →</a></p>
+<footer><nav><a lang="es-AR" hreflang="es-AR" href="../guide/es.html">Español</a> <a lang="ru-RU" hreflang="ru-RU" href="../guide/ru.html">Русский</a> <a lang="uk-UA" hreflang="uk-UA" href="../guide/uk.html">Українська</a> <a lang="de-DE" hreflang="de-DE" href="../guide/de.html">Deutsch</a> <a lang="ja-JP" hreflang="ja-JP" href="../guide/ja.html">日本語</a> <a lang="en-US" hreflang="en-US" href="../guide/en.html">English</a> <a lang="fr-FR" hreflang="fr-FR" href="../guide/fr.html">Français</a> <a lang="pt-BR" hreflang="pt-BR" href="../guide/pt.html">Português</a> <a lang="ko-KR" hreflang="ko-KR" href="../guide/ko.html">한국어</a> <a lang="zh-CN" hreflang="zh-CN" href="../guide/zh.html">简体中文</a> <a lang="cs-CZ" hreflang="cs-CZ" href="../guide/cs.html">Čeština</a></nav><a href="https://github.com/Alexander-Aue-Johr/magicka-patch/issues">发送反馈 · GitHub</a></footer>
+</main></body></html>

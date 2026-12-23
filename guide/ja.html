@@ -1,0 +1,47 @@
+<!doctype html><html lang="ja-JP"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'">
+<meta name="robots" content="index,follow">
+<title>Magicka Community Patch — インストールと機能</title>
+<meta name="description" content="Steam 版の初代『Magicka』向け非公式パッチです。安定性、シーンの読み込み、マルチプレイを改善し、Windows と Proton を使う Linux 向けに表示設定を追加します。">
+<link rel="canonical" href="https://alexander-aue-johr.github.io/magicka-patch/guide/ja.html">
+<link rel="alternate" hreflang="es-AR" href="https://alexander-aue-johr.github.io/magicka-patch/guide/es.html">
+<link rel="alternate" hreflang="ru-RU" href="https://alexander-aue-johr.github.io/magicka-patch/guide/ru.html">
+<link rel="alternate" hreflang="uk-UA" href="https://alexander-aue-johr.github.io/magicka-patch/guide/uk.html">
+<link rel="alternate" hreflang="de-DE" href="https://alexander-aue-johr.github.io/magicka-patch/guide/de.html">
+<link rel="alternate" hreflang="ja-JP" href="https://alexander-aue-johr.github.io/magicka-patch/guide/ja.html">
+<link rel="alternate" hreflang="en-US" href="https://alexander-aue-johr.github.io/magicka-patch/guide/en.html">
+<link rel="alternate" hreflang="fr-FR" href="https://alexander-aue-johr.github.io/magicka-patch/guide/fr.html">
+<link rel="alternate" hreflang="pt-BR" href="https://alexander-aue-johr.github.io/magicka-patch/guide/pt.html">
+<link rel="alternate" hreflang="ko-KR" href="https://alexander-aue-johr.github.io/magicka-patch/guide/ko.html">
+<link rel="alternate" hreflang="zh-CN" href="https://alexander-aue-johr.github.io/magicka-patch/guide/zh.html">
+<link rel="alternate" hreflang="cs-CZ" href="https://alexander-aue-johr.github.io/magicka-patch/guide/cs.html">
+<link rel="alternate" hreflang="x-default" href="https://alexander-aue-johr.github.io/magicka-patch/guide/en.html">
+<meta property="og:url" content="https://alexander-aue-johr.github.io/magicka-patch/guide/ja.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="Magicka Community Patch — インストールと機能">
+<meta property="og:description" content="Steam 版の初代『Magicka』向け非公式パッチです。安定性、シーンの読み込み、マルチプレイを改善し、Windows と Proton を使う Linux 向けに表示設定を追加します。">
+<meta property="og:image" content="https://alexander-aue-johr.github.io/magicka-patch/classroom.jpg">
+<meta property="og:image:alt" content="Magicka Community Patch">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Magicka Community Patch","url":"https://alexander-aue-johr.github.io/magicka-patch/","description":"Steam 版の初代『Magicka』向け非公式パッチです。安定性、シーンの読み込み、マルチプレイを改善し、Windows と Proton を使う Linux 向けに表示設定を追加します。","softwareVersion":"0.1.0-preview.6","operatingSystem":["Windows","Linux (Proton)","SteamOS"],"applicationCategory":"GameApplication","inLanguage":["es-AR","ru-RU","uk-UA","de-DE","ja-JP","en-US","fr-FR","pt-BR","ko-KR","zh-CN","cs-CZ"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"downloadUrl":["https://github.com/Alexander-Aue-Johr/magicka-patch/releases/download/0.1.0-preview.6/MagickaCommunityPatchSetup.exe","https://github.com/Alexander-Aue-Johr/magicka-patch/releases/download/0.1.0-preview.6/MagickaPatchInstaller"]}</script>
+<link rel="stylesheet" href="../guide.css"></head><body><main>
+<header><a href="../?lang=ja-JP">‹ 教室を開く</a><a href="https://github.com/Alexander-Aue-Johr/magicka-patch/releases/tag/0.1.0-preview.6">0.1.0-preview.6</a></header>
+<h1>Magicka Community Patch</h1><p class="lead">Steam 版の初代『Magicka』向け非公式パッチです。安定性、シーンの読み込み、マルチプレイを改善し、Windows と Proton を使う Linux 向けに表示設定を追加します。</p>
+<img src="../classroom.jpg" width="1280" height="720" alt="Magicka Community Patch">
+<h2>インストールまたは更新</h2><p>Steam から Magicka を一度起動し、ゲームを終了してインストーラーを開きます。確定する前にゲームのフォルダーを確認してください。</p><p>Linux または SteamOS では MagickaPatchInstaller を開きます。必要に応じてファイルのプロパティで実行を許可してください。</p>
+<aside>セーブデータをバックアップしてください。マルチプレイでは全員が同じプレビュー版を使用してください。</aside>
+<div class="downloads"><a download href="https://github.com/Alexander-Aue-Johr/magicka-patch/releases/download/0.1.0-preview.6/MagickaCommunityPatchSetup.exe">Windows · プレビュー版</a><a download href="https://github.com/Alexander-Aue-Johr/magicka-patch/releases/download/0.1.0-preview.6/MagickaPatchInstaller">Linux / SteamOS · x86-64</a></div>
+<p>ゲームのフォルダー、テレメトリ、自動更新の設定とアンインストールは、パソコンのインストーラーで行えます。</p>
+<h2>パッチの仕組み</h2>
+<section><h3>読み込みと解放の順序</h3><p>次のシーンを読み込んでから前のシーンを解放し、切り替え中も共有テクスチャやモデルを利用できるようにします。</p></section>
+<section><h3>Steam の招待</h3><p>Steam の応答を現在の招待と照合し、ロビーのサーバー情報を待ちます。</p></section>
+<section><h3>Steam の送信処理</h3><p>Steam がメッセージをまとめるため約200ミリ秒待つ場合がありました。信頼性のあるメッセージの即時送信を求め、呪文の反応改善を図ります。</p></section>
+<section><h3>画面モード</h3><p>メインまたは一時停止メニューでウィンドウ、枠なし全画面、排他全画面を選べます。15秒以内に確認しなければ元に戻ります。メニューの本は同じ描画デバイスを使います。起動時は保存した設定を使い、排他全画面はフォーカス取得時に始まり、読み込み中も続きます。切り替え中に深度バッファーが早く解放されるのを防ぎます。</p></section>
+<section><h3>UI の拡大率</h3><p>2560 × 1440未満でも HUD を拡大できます。自動設定は高さ1080ピクセルまで100%、それより上は125%、2160から200%です。小さい画面で制限されても設定を記憶します。</p></section>
+<section><h3>点滅の強さ</h3><p>メインまたは一時停止メニューで100%から10%まで10刻みで選ぶか、点滅をオフにできます。</p></section>
+<section><h3>自動更新</h3><p>プレビュー版は安定版が出るまで同じ系列を追います。更新にはインストーラー、ゲーム、コード比較が含まれます。適用時期は自分で選べます。</p></section>
+<p><a href="../?lang=ja-JP#changes">パッチの仕組み →</a></p>
+<footer><nav><a lang="es-AR" hreflang="es-AR" href="../guide/es.html">Español</a> <a lang="ru-RU" hreflang="ru-RU" href="../guide/ru.html">Русский</a> <a lang="uk-UA" hreflang="uk-UA" href="../guide/uk.html">Українська</a> <a lang="de-DE" hreflang="de-DE" href="../guide/de.html">Deutsch</a> <a lang="ja-JP" hreflang="ja-JP" href="../guide/ja.html">日本語</a> <a lang="en-US" hreflang="en-US" href="../guide/en.html">English</a> <a lang="fr-FR" hreflang="fr-FR" href="../guide/fr.html">Français</a> <a lang="pt-BR" hreflang="pt-BR" href="../guide/pt.html">Português</a> <a lang="ko-KR" hreflang="ko-KR" href="../guide/ko.html">한국어</a> <a lang="zh-CN" hreflang="zh-CN" href="../guide/zh.html">简体中文</a> <a lang="cs-CZ" hreflang="cs-CZ" href="../guide/cs.html">Čeština</a></nav><a href="https://github.com/Alexander-Aue-Johr/magicka-patch/issues">フィードバック送信 · GitHub</a></footer>
+</main></body></html>

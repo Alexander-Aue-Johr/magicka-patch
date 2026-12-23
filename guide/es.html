@@ -1,0 +1,47 @@
+<!doctype html><html lang="es-AR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'">
+<meta name="robots" content="index,follow">
+<title>Magicka Community Patch — Instalación y funciones</title>
+<meta name="description" content="Un parche no oficial para el primer Magicka de Steam. Mejora la estabilidad, la carga de escenas y el multijugador, y añade opciones de pantalla en Windows y Linux con Proton.">
+<link rel="canonical" href="https://alexander-aue-johr.github.io/magicka-patch/guide/es.html">
+<link rel="alternate" hreflang="es-AR" href="https://alexander-aue-johr.github.io/magicka-patch/guide/es.html">
+<link rel="alternate" hreflang="ru-RU" href="https://alexander-aue-johr.github.io/magicka-patch/guide/ru.html">
+<link rel="alternate" hreflang="uk-UA" href="https://alexander-aue-johr.github.io/magicka-patch/guide/uk.html">
+<link rel="alternate" hreflang="de-DE" href="https://alexander-aue-johr.github.io/magicka-patch/guide/de.html">
+<link rel="alternate" hreflang="ja-JP" href="https://alexander-aue-johr.github.io/magicka-patch/guide/ja.html">
+<link rel="alternate" hreflang="en-US" href="https://alexander-aue-johr.github.io/magicka-patch/guide/en.html">
+<link rel="alternate" hreflang="fr-FR" href="https://alexander-aue-johr.github.io/magicka-patch/guide/fr.html">
+<link rel="alternate" hreflang="pt-BR" href="https://alexander-aue-johr.github.io/magicka-patch/guide/pt.html">
+<link rel="alternate" hreflang="ko-KR" href="https://alexander-aue-johr.github.io/magicka-patch/guide/ko.html">
+<link rel="alternate" hreflang="zh-CN" href="https://alexander-aue-johr.github.io/magicka-patch/guide/zh.html">
+<link rel="alternate" hreflang="cs-CZ" href="https://alexander-aue-johr.github.io/magicka-patch/guide/cs.html">
+<link rel="alternate" hreflang="x-default" href="https://alexander-aue-johr.github.io/magicka-patch/guide/en.html">
+<meta property="og:url" content="https://alexander-aue-johr.github.io/magicka-patch/guide/es.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:title" content="Magicka Community Patch — Instalación y funciones">
+<meta property="og:description" content="Un parche no oficial para el primer Magicka de Steam. Mejora la estabilidad, la carga de escenas y el multijugador, y añade opciones de pantalla en Windows y Linux con Proton.">
+<meta property="og:image" content="https://alexander-aue-johr.github.io/magicka-patch/classroom.jpg">
+<meta property="og:image:alt" content="Magicka Community Patch">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Magicka Community Patch","url":"https://alexander-aue-johr.github.io/magicka-patch/","description":"Un parche no oficial para el primer Magicka de Steam. Mejora la estabilidad, la carga de escenas y el multijugador, y añade opciones de pantalla en Windows y Linux con Proton.","softwareVersion":"0.1.0-preview.6","operatingSystem":["Windows","Linux (Proton)","SteamOS"],"applicationCategory":"GameApplication","inLanguage":["es-AR","ru-RU","uk-UA","de-DE","ja-JP","en-US","fr-FR","pt-BR","ko-KR","zh-CN","cs-CZ"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"downloadUrl":["https://github.com/Alexander-Aue-Johr/magicka-patch/releases/download/0.1.0-preview.6/MagickaCommunityPatchSetup.exe","https://github.com/Alexander-Aue-Johr/magicka-patch/releases/download/0.1.0-preview.6/MagickaPatchInstaller"]}</script>
+<link rel="stylesheet" href="../guide.css"></head><body><main>
+<header><a href="../?lang=es-AR">‹ Abrir el aula</a><a href="https://github.com/Alexander-Aue-Johr/magicka-patch/releases/tag/0.1.0-preview.6">0.1.0-preview.6</a></header>
+<h1>Magicka Community Patch</h1><p class="lead">Un parche no oficial para el primer Magicka de Steam. Mejora la estabilidad, la carga de escenas y el multijugador, y añade opciones de pantalla en Windows y Linux con Proton.</p>
+<img src="../classroom.jpg" width="1280" height="720" alt="Magicka Community Patch">
+<h2>Instalar o actualizar</h2><p>Abrí Magicka una vez desde Steam, cerrá el juego y ejecutá el instalador. Revisá la carpeta del juego antes de confirmar.</p><p>En Linux o SteamOS, abrí MagickaPatchInstaller. Si hace falta, permití su ejecución en las propiedades del archivo.</p>
+<aside>Hacé una copia de tus partidas. Para jugar en línea, usen la misma versión preliminar en todos los equipos.</aside>
+<div class="downloads"><a download href="https://github.com/Alexander-Aue-Johr/magicka-patch/releases/download/0.1.0-preview.6/MagickaCommunityPatchSetup.exe">Windows · Versión preliminar</a><a download href="https://github.com/Alexander-Aue-Johr/magicka-patch/releases/download/0.1.0-preview.6/MagickaPatchInstaller">Linux / SteamOS · x86-64</a></div>
+<p>El instalador local permite elegir la carpeta del juego, configurar la telemetría y las actualizaciones automáticas o desinstalar el parche.</p>
+<h2>¿Cómo funciona el parche?</h2>
+<section><h3>Orden de carga y descarga</h3><p>Cargar la escena siguiente antes de descargar la anterior conserva las texturas y modelos compartidos durante la transición.</p></section>
+<section><h3>Invitaciones de Steam</h3><p>Las respuestas se asocian a la invitación activa y se esperan los datos del servidor de la sala.</p></section>
+<section><h3>Envío por Steam</h3><p>Steam podía agrupar mensajes hasta unos 200 ms. El parche pide enviar los mensajes fiables de inmediato, lo que puede agilizar los hechizos.</p></section>
+<section><h3>Modo de pantalla</h3><p>En el menú principal o de pausa elegí ventana, pantalla sin bordes o exclusiva. Sin confirmación se vuelve al modo anterior en 15 segundos. El libro conserva el dispositivo gráfico. El juego arranca en el modo guardado. El modo exclusivo se activa al recibir el foco y se mantiene durante la carga. El búfer de profundidad queda protegido durante el cambio.</p></section>
+<section><h3>Escala de interfaz</h3><p>La interfaz se puede ampliar por debajo de 2560 × 1440. En automático se usa 100 % hasta 1080 píxeles de alto, 125 % por encima y 200 % desde 2160. La elección se guarda aunque la pantalla limite la escala.</p></section>
+<section><h3>Intensidad de destellos</h3><p>Desde el menú principal o de pausa elegí del 100 % al 10 % en pasos de diez o desactivá los destellos.</p></section>
+<section><h3>Actualizaciones automáticas</h3><p>Las versiones preliminares siguen su serie hasta la estable. Cada actualización incluye instalador, juego y comparación de código. Vos elegís cuándo instalarla.</p></section>
+<p><a href="../?lang=es-AR#changes">¿Cómo funciona el parche? →</a></p>
+<footer><nav><a lang="es-AR" hreflang="es-AR" href="../guide/es.html">Español</a> <a lang="ru-RU" hreflang="ru-RU" href="../guide/ru.html">Русский</a> <a lang="uk-UA" hreflang="uk-UA" href="../guide/uk.html">Українська</a> <a lang="de-DE" hreflang="de-DE" href="../guide/de.html">Deutsch</a> <a lang="ja-JP" hreflang="ja-JP" href="../guide/ja.html">日本語</a> <a lang="en-US" hreflang="en-US" href="../guide/en.html">English</a> <a lang="fr-FR" hreflang="fr-FR" href="../guide/fr.html">Français</a> <a lang="pt-BR" hreflang="pt-BR" href="../guide/pt.html">Português</a> <a lang="ko-KR" hreflang="ko-KR" href="../guide/ko.html">한국어</a> <a lang="zh-CN" hreflang="zh-CN" href="../guide/zh.html">简体中文</a> <a lang="cs-CZ" hreflang="cs-CZ" href="../guide/cs.html">Čeština</a></nav><a href="https://github.com/Alexander-Aue-Johr/magicka-patch/issues">Enviar feedback · GitHub</a></footer>
+</main></body></html>

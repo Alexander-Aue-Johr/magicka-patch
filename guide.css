@@ -1,0 +1,21 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;font:17px/1.6 "Segoe UI",sans-serif;background:#100e10;color:#eee0cf}
+body{margin:0;padding:clamp(0px,3vw,40px);background:radial-gradient(ellipse at 50% 0,#45261d,transparent 58rem)}
+main{max-width:56rem;margin:auto;padding:clamp(22px,6vw,72px);background:#201712;border:1px solid #876449;box-shadow:0 12px 50px #09060688,inset 0 0 0 4px #281c14,inset 0 0 0 5px #69442d;overflow-wrap:anywhere}
+header,nav,.downloads{display:flex;align-items:center;gap:.6em 1.1em;flex-wrap:wrap}
+header{justify-content:space-between;font-size:.95rem}
+a{color:#f4c888;text-underline-offset:.2em}
+a:hover,a:focus-visible{color:#fff3c9}
+h1,h2,h3{font-family:Georgia,serif;font-weight:normal;color:#ffdd99;margin-bottom:.3em;line-height:1.2}
+h1{font-size:clamp(2rem,4vw,3rem);margin-top:1em}
+h2{font-size:1.7rem;border-top:1px solid #755437;padding-top:1.2em;margin-top:1.4em}
+h3{font-size:1.3rem}
+.lead{font-size:1.12rem}
+p{margin:.5em 0 1em}
+aside{border-left:3px solid #cd9554;background:#443025;padding:.65rem 1rem}
+.downloads{margin:1.5em 0 1em}
+.downloads a{background:linear-gradient(130deg,#453021,#291e17);color:#ffe7b0;border:1px solid #c99756;padding:.6em 1em;text-decoration:none;border-radius:4px}
+.downloads a:hover{background:#654225}
+footer{border-top:1px solid #755437;padding-top:1.5em;margin-top:2em}
+nav{margin-bottom:1em}
+img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid #876449}
