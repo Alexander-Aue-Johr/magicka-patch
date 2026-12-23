@@ -167,6 +167,11 @@ dialog.about{width:min(46rem,94vw);background:radial-gradient(ellipse at top lef
 .about .feature-list{color:#f7ce8f;font-size:.95em;line-height:1.55}
 .about h2{color:#ffdfa3;font:22px Georgia,serif;margin:1em 0 .45em}
 .about video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#17121a;border:1px solid #977446}
+/* Keep the browser's playback controls below the comparison caption. */
+@supports (height:1cqi){
+ .about #content{container-type:inline-size}
+ .about video[controls]:not(:fullscreen){height:calc(56.25cqi + 58px);object-fit:contain;object-position:top}
+}
 .about .note{font-size:.87em;color:#decbb5;margin:.65em 0 1em}
 .about .choices{margin-top:1em}
 .about .choices>*{flex:1}
