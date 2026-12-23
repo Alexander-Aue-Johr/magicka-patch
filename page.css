@@ -6,6 +6,13 @@ body{background:#100e13}#toolbar,#menu,#fallback{z-index:2}#info{font:23px Georg
 #progress{pointer-events:none;padding-bottom:110px;background:radial-gradient(ellipse at 50% 140%,#432514,#161011 55%,#0d0b10)}
 #progress h1{font:clamp(23px,3vw,40px) Georgia,serif;color:#f8dfa8;margin:0}#status{max-width:48ch;font-size:clamp(16px,1.5vw,22px);margin:0}progress{accent-color:#e4b45c}
 dialog{background:linear-gradient(145deg,#2c1e16,#181410 76%);color:#feeabb;border:1px solid #956436;width:min(34rem,92vw);font:18px/1.5 "Segoe UI",sans-serif}dialog h1{font:23px/1.3 Georgia,serif;color:#ffdf91}dialog p{margin:0 0 1rem}
+dialog.consent{width:min(35rem,94vw);border-color:#b68950;box-shadow:0 12px 50px #0009,inset 0 0 0 3px #241810,inset 0 0 0 4px #76522d}
+.consent h1{font-size:clamp(21px,4vw,25px);text-wrap:balance;outline:none}
+.consent #content{font-size:clamp(16px,2.2vw,18px);color:#f5e5ca}
+.consent p:last-child{color:#dec298;font-size:.92em;margin:0}
+.consent footer{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.consent footer button{padding:.55em .3em;font-size:clamp(16px,3vw,18px)}
+.consent footer button:focus-visible{outline:2px solid #ffdc8d;outline-offset:3px}
 .choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(8em,1fr));gap:10px;margin-block:.6em 1em}
 #content select{background:#241c16;padding:8px;border:1px solid #916434;width:100%;margin-bottom:1em}
 #content label{display:block;margin-bottom:1em}input{accent-color:#df9e4b}button svg{height:22px;width:22px;fill:currentColor}
