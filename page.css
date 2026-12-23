@@ -117,7 +117,7 @@ dialog.review{background:#321608 url(./leather.jpg);max-width:99vw;width:98vw;he
  .review button,.review .browse button,.review footer button{padding:6px;font-size:13px}
 }
 @media(max-width:820px){
- .review h1{max-width:65%}
+ .review h1{max-width:calc(100% - 128px);white-space:normal;line-height:1.2;flex-shrink:0;padding-block:6px}
  .review #content>.browse{position:static;max-width:100%;font-size:12px}
  .review #content{grid-template-rows:auto minmax(0,1fr)}
  .summary{grid-template-columns:40% 1fr}
@@ -130,12 +130,15 @@ dialog.review{background:#321608 url(./leather.jpg);max-width:99vw;width:98vw;he
  #preview{font-size:11px;top:55px;left:auto;right:6px}
 }
 @media(max-width:580px),(max-height:510px){
- .summary p,.legend,.controls select{display:none}.summary{grid-template-columns:1fr;padding:0}
+ .legend,.controls select{display:none}.summary{grid-template-columns:1fr;padding:0;gap:4px}
+ .summary p{max-height:min(4em,12vh);overflow-wrap:anywhere}
+ .review #content>.browse button{white-space:normal;line-height:1.15;min-width:0}
+ .review .controls input{min-width:0}
  .review #content .summary select{padding:4px}
  .review #content>.browse,.review .controls{gap:3px}
  .review .browse button{padding:5px;font-size:11px}
  .review .folio{padding-top:2px;margin-top:2px}
- .review h1{line-height:27px}
+ .review h1{line-height:1.2}
  .review footer{top:4px}
  .change .pane>div>div:before{width:3.3em;padding-right:.4em}
  .leaves{grid-template-rows:12% 79%}
