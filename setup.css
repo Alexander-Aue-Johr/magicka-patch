@@ -1,0 +1,80 @@
+:root {
+  color-scheme: dark;
+  --gold: #ecc079;
+  --ink: #100f16;
+  --muted: #c9c2b9;
+  background: var(--ink);
+  color: #efe8e0;
+  font: 15px/1.45 "Segoe UI", "Noto Sans", sans-serif;
+}
+* { box-sizing: border-box }
+body { margin: 0; overflow: hidden }
+[hidden] { display: none !important }
+#stage, #effects, #progress, #stage > iframe, #stage > section { position: fixed; inset: 0; width: 100%; height: 100%; border: 0 }
+#effects { pointer-events: none; overflow: hidden }
+button, select, input, textarea { font: inherit; color: inherit }
+button, select, input[type=checkbox], summary, a { cursor: pointer }
+button { border: 0; background: none; padding: 0 }
+:focus-visible { outline: 2px solid #fed292; outline-offset: -2px }
+button:disabled { opacity: .46; cursor: default }
+#menu { position: fixed; left: 12px; bottom: 20px; right: 12px; display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 10px }
+#toolbar { display: flex; position: fixed; top: 12px; right: 14px; background: #101118b5; border-radius: 12px }
+#toolbar button { display: grid; place-items: center; width: 40px; height: 40px; color: #d3cad1; border-radius: 50% }
+#toolbar button:hover { color: #fff0c8; background: #fff2 }
+svg { flex-shrink: 0; width: 23px; height: 23px; fill: currentColor }
+#progress, #stage > section { display: grid; place-items: center; text-align: center; padding: 24px; gap: 20px; align-content: center; background: var(--ink) }
+#progress::before { content: ''; width: 30px; height: 30px; border: 2px solid #645438; border-top-color: var(--gold); border-radius: 50%; animation: spin .9s linear infinite }
+@keyframes spin { to { transform: rotate(360deg) } }
+body.scene #progress { background: #0809109a }
+#stage > .flat {
+  text-align: left; padding: 76px 18px 24px; background: radial-gradient(ellipse at 40% 41%, #372620, #15131c, #090910);
+  grid-template-rows: minmax(0, 1fr);
+}
+#stage > .flat.valid { padding-bottom: 110px }
+@media (width < 1074px) {
+  #menu { grid-template-columns: repeat(4, minmax(0, 1fr)) }
+  #stage > .flat.valid { padding-bottom: 160px }
+}
+@media (width < 624px) {
+  #menu { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  #stage > .flat.valid { padding-bottom: 252px }
+}
+.flat article, dialog {
+  background: #17171e; color: inherit; border: 1px solid #705239; border-radius: 16px;
+  box-shadow: 0 18px 80px #0603058c; width: min(100%, 560px); padding: 24px;
+}
+.flat article { overflow: auto; max-height: 100%; width: min(100%, 580px); background: #12121ae9 }
+h1 { margin: 0; color: var(--gold); font: 26px/1.25 Georgia, serif }
+p, #content { overflow-wrap: anywhere }
+p { margin: 10px 0; white-space: pre-line }
+.path { color: var(--muted); font-size: 13px; overflow-wrap: anywhere; user-select: text }
+.failure { color: #ffc27c; user-select: text }
+summary { color: var(--gold) }
+dialog { width: min(560px, 94vw); max-height: 91vh; padding: 0; overflow: hidden }
+dialog::backdrop { background: #07060ab0; backdrop-filter: blur(2px) }
+dialog form { display: flex; flex-direction: column; max-height: 90vh; padding: 24px 0 }
+dialog :where(h1, footer) { margin-inline: 24px; flex-shrink: 0 }
+#content { overflow: auto; padding: 0 24px; margin-block: 18px 0; scrollbar-color: #896643 transparent }
+footer { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; margin-top: 20px }
+.flat footer { justify-content: flex-start }
+footer button { color: var(--gold); font-weight: 600; padding: 9px 18px; border-radius: 24px }
+footer button:hover { background: #ffc97412 }
+footer .primary { color: #3a2300; background: var(--gold) }
+footer .primary:enabled:hover { background: #ffda9f }
+hr { border: 0; height: 1px; background: #5b5149; margin: 10px 0 }
+.row { display: flex; align-items: center; gap: 14px; padding: 11px 12px; min-height: 48px; text-align: left; width: 100%; border-radius: 9px; font-size: 14px }
+button.row:hover, a.row:hover, label.row:hover { background: #ffffff0b }
+.row svg { color: #d8cbbd }
+.row span { min-width: 0; flex: 1 }
+.row small { display: block; color: var(--muted) }
+.row select { width: 100%; background: #17171e; padding: 4px; border: 0 }
+.row input { appearance: none; background: #32303a; border: 1px solid #8a8391; border-radius: 14px; width: 42px; height: 24px; margin: 0; flex-shrink: 0 }
+.row input::before { content: ''; display: block; width: 16px; height: 16px; margin: 3px; border-radius: 50%; background: #c3bdc8; transition: transform .16s }
+.row input:checked { background: var(--gold); border-color: var(--gold) }
+.row input:checked::before { transform: translateX(18px); background: #39250d }
+.row:has(input) { cursor: pointer }
+.field { display: grid; gap: 5px; margin: 0 0 16px; font-size: 14px; color: var(--muted) }
+.field input, .field textarea { border: 1px solid #81756d; border-radius: 7px; background: var(--ink); color: #efe8e0; padding: 9px; width: 100%; resize: vertical }
+.sakura { color: #f2a9c5; font: 30px Georgia, serif }
+a.row { color: inherit; text-decoration: none }
+.row img { height: 42px; width: 42px; object-fit: cover; border-radius: 5px }

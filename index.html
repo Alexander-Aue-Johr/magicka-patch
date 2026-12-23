@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="index,follow"><meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data:; script-src 'self'; style-src 'self' 'unsafe-inline'; frame-src 'self'; connect-src 'self' https://eu.i.posthog.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Magicka Community Patch · Preview</title>
+  <link rel="stylesheet" href="./setup.css"><link rel="stylesheet" href="./buttons.css"><link rel="stylesheet" href="./page.css">
+</head>
+<body>
+  <main id="stage"></main>
+  <span id="preview"></span>
+  <div id="effects" aria-hidden="true"></div>
+  <section id="progress" role="status"><h1>Magicka Community Patch</h1><p id="status"></p><progress></progress></section>
+  <div id="toolbar" hidden>
+    <button id="info" type="button">ⓘ</button><button id="fullscreen" type="button"></button>
+    <button id="audio" type="button"></button><button id="options" type="button"></button>
+  </div>
+  <nav id="menu" hidden></nav>
+  <div id="fallback">
+    <a id="windows" download href="https://github.com/Alexander-Aue-Johr/magicka-patch/releases/download/0.1.0-preview.5/MagickaCommunityPatchSetup.exe">Windows</a>
+    <a id="linux" download href="https://github.com/Alexander-Aue-Johr/magicka-patch/releases/download/0.1.0-preview.5/Magicka-Community-Patch-linux-x86_64.tar.gz">Linux</a>
+    <a id="updater" href="magicka-patch://update/">Open updater</a>
+  </div>
+  <dialog aria-labelledby="dialog-title">
+    <form method="dialog"><h1 id="dialog-title"></h1><div id="content"></div><footer></footer></form>
+  </dialog>
+  <script type="module" src="./menu.js"></script>
+</body></html>

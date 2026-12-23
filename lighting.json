@@ -1,0 +1,20 @@
+{
+  "source": "classroom_background.dart: _initializeCamera, _lighting, _createLights and _roomLight",
+  "roomBrightness": 0.88,
+  "figureLight": 0.05,
+  "warmth": 1,
+  "candlePower": 149250,
+  "candleRadius": 6.25,
+  "ambientIntensity": 0.055,
+  "camera": {
+    "aperture": 8,
+    "shutterSeconds": 0.016666666666666666,
+    "iso": 200
+  },
+  "calibration": {
+    "exposure": 1.12,
+    "key": 1.15,
+    "fill": 0.25,
+    "point": 0.85
+  }
+}

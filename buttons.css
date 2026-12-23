@@ -1,0 +1,88 @@
+.magic-button {
+  appearance: none;
+  box-sizing: border-box;
+  position: relative;
+  display: block;
+  width: 100%;
+  min-width: 0;
+  height: 46px;
+  padding: 0;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  overflow: visible;
+  touch-action: manipulation;
+  user-select: none;
+}
+.magic-button:disabled { cursor: default; opacity: .65; }
+.magic-button:enabled:is(:hover, :focus-visible)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  border: 1px solid #ffd897;
+  z-index: 3;
+}
+.magic-button:focus-visible { outline: 2px solid #ffd897; outline-offset: 3px; }
+.magic-button > * { position: absolute; pointer-events: none; }
+.magic-button .frame { inset: 0; width: 100%; height: 100%; }
+.magic-button .symbol {
+  top: 50%;
+  left: 30px;
+  transform: translate(-50%,-50%);
+  color: #fff0c8;
+  width: 22px;
+  height: 22px;
+  fill: currentColor;
+  z-index: 2;
+}
+.magic-button .caption {
+  left: 54px;
+  right: 16px;
+  top: 1px;
+  bottom: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  font: normal 16px Georgia, serif;
+  color: #f7d897;
+  text-shadow: 0 0 3px black;
+  white-space: nowrap;
+}
+.magic-button .caption span {
+  flex: none;
+  transform-origin: left center;
+}
+.magic-button.patron .caption { left: calc(20.5% + 36px); }
+.magic-button.patron {
+  background: radial-gradient(circle 67px at 20.5% 50%, #ff5a207d, #ff260b38 52%, transparent),
+              linear-gradient(to bottom right, #441005, #130706 52%, #5b1607);
+  box-shadow: inset 0 0 0 1.2px #ff9a3ddd, inset 0 0 24px #ff4b1936, 0 0 22px 12px #ff4b1931;
+}
+.viewing-book .magic-button.patron { box-shadow: inset 0 0 0 1.2px #ff9a3ddd; }
+.magic-button .heart {
+  top: 52%;
+  left: 20.5%;
+  width: 48px;
+  height: 48px;
+  transform: translate(-50%,-50%) scale(.82);
+  transition: filter 1s ease-in-out, transform 1s ease-in-out;
+}
+.magic-button:enabled:is(:hover,:focus-visible) .heart {
+  transform: translate(-50%,-50%);
+  filter: drop-shadow(0 0 3px #ffb45eb0) drop-shadow(0 0 16px #f53);
+}
+.magic-button .arcane-fx {
+  position: fixed;
+  pointer-events: none;
+  z-index: 1;
+  mix-blend-mode: plus-lighter;
+}
+@media (max-width: 450px), (min-width: 600px) and (max-width: 740px), (min-width: 1050px) and (max-width: 1400px) {
+  .magic-button:not(.patron) .symbol { left: 19px; }
+  .magic-button:not(.patron) .caption { left: 36px; right: 8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .magic-button .heart { transition: none; }
+}
