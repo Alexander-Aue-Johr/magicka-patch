@@ -156,12 +156,18 @@ dialog.review{background:#321608 url(./leather.jpg);max-width:99vw;width:98vw;he
 #overview h1,#overview h2{color:#ffdc95;font-family:Georgia,serif}
 #overview nav{display:flex;flex-wrap:wrap;gap:12px}
 #overview a{color:#ffd691}
-#toolbar #info{display:grid;place-items:center;width:40px;height:40px;color:#d3cad1;border-radius:50%}
-#toolbar #info:hover{color:#fff0c8;background:#fff2}
+#toolbar :is(#info,#github){display:grid;place-items:center;width:40px;height:40px;color:#d3cad1;border-radius:50%}
+#toolbar :is(#info,#github):hover{color:#fff0c8;background:#fff2}
 #toolbar :is(a,button):focus-visible{background:#563d2d}
 .choices a{display:flex;align-items:center;justify-content:center}
-dialog.about{width:min(39rem,94vw);background:radial-gradient(ellipse at top left,#452c1d,transparent 65%),#1c1513;border:1px solid #b78a54;box-shadow:inset 0 0 0 3px #241810,inset 0 0 0 4px #735132}
+dialog.about{width:min(46rem,94vw);background:radial-gradient(ellipse at top left,#452c1d,transparent 65%),#1c1513;border:1px solid #b78a54;box-shadow:inset 0 0 0 3px #241810,inset 0 0 0 4px #735132}
 .about .edition{font:16px Georgia,serif;color:#f7ce8f;padding-bottom:.8em;border-bottom:1px solid #95643680}
+#toolbar #github img{opacity:.82}
+#toolbar #github:hover img{opacity:1}
+.about .feature-list{color:#f7ce8f;font-size:.95em;line-height:1.55}
+.about h2{color:#ffdfa3;font:22px Georgia,serif;margin:1em 0 .45em}
+.about video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#17121a;border:1px solid #977446}
+.about .note{font-size:.87em;color:#decbb5;margin:.65em 0 1em}
 .about .choices{margin-top:1em}
 .about .choices>*{flex:1}
 .about .choices button,.about .choices a{display:flex;justify-content:center;align-items:center;line-height:1.3}
